@@ -1,0 +1,35 @@
+{
+  "company_name": "Northstar Components Manufacturing",
+  "plants": [
+    "Plant A - Houston Assembly",
+    "Plant B - Dallas Fabrication",
+    "Plant C - Austin Packaging"
+  ],
+  "departments": [
+    "Assembly",
+    "Fabrication",
+    "Packaging",
+    "Maintenance",
+    "Quality Control",
+    "Warehouse"
+  ],
+  "standard_shift_goals": {
+    "safety": "Zero recordable incidents and immediate reporting of hazards.",
+    "quality": "Follow documented inspection steps and quarantine suspect material.",
+    "production": "Meet planned throughput without bypassing safety or quality checks.",
+    "maintenance": "Report abnormal noise, vibration, leaks, heat, alarms, and repeated stoppages."
+  },
+  "escalation_contacts": {
+    "maintenance": "Maintenance Lead",
+    "safety": "EHS Coordinator",
+    "quality": "Quality Engineer",
+    "production": "Production Manager"
+  },
+  "general_rules": [
+    "Follow lockout/tagout before servicing energized equipment.",
+    "Do not bypass machine guarding or interlocks.",
+    "Stop work when there is injury risk, fire risk, chemical exposure, or unknown equipment behavior.",
+    "Document downtime reason, start time, end time, suspected cause, and action taken.",
+    "Escalate repeated faults instead of repeatedly resetting equipment."
+  ]
+}

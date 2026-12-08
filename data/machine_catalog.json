@@ -1,0 +1,79 @@
+{
+  "machines": [
+    {
+      "machine_id": "CNC-101",
+      "machine_name": "CNC Milling Cell CNC-101",
+      "department": "Fabrication",
+      "common_checks": [
+        "coolant level",
+        "tool wear",
+        "spindle noise",
+        "chip buildup",
+        "door interlock",
+        "workholding condition"
+      ],
+      "common_faults": [
+        "tool chatter",
+        "dimensional drift",
+        "coolant flow alarm",
+        "excess vibration"
+      ]
+    },
+    {
+      "machine_id": "ASM-118",
+      "machine_name": "Automated Assembly Station ASM-118",
+      "department": "Assembly",
+      "common_checks": [
+        "guarding",
+        "sensor alignment",
+        "air pressure",
+        "fixture wear",
+        "reject bin status",
+        "emergency stop"
+      ],
+      "common_faults": [
+        "misfeed",
+        "sensor fault",
+        "low air pressure",
+        "part jam"
+      ]
+    },
+    {
+      "machine_id": "PC-204",
+      "machine_name": "Packaging Conveyor PC-204",
+      "department": "Packaging",
+      "common_checks": [
+        "belt tracking",
+        "roller condition",
+        "drive motor noise",
+        "photo-eye cleanliness",
+        "guarding",
+        "emergency stop"
+      ],
+      "common_faults": [
+        "belt drift",
+        "squealing bearing",
+        "photo-eye blockage",
+        "intermittent stoppage"
+      ]
+    },
+    {
+      "machine_id": "QC-330",
+      "machine_name": "Quality Inspection Bench QC-330",
+      "department": "Quality Control",
+      "common_checks": [
+        "calibration status",
+        "gauge condition",
+        "lighting",
+        "sample labels",
+        "measurement log completeness"
+      ],
+      "common_faults": [
+        "expired calibration",
+        "missing sample labels",
+        "measurement variance",
+        "incomplete inspection record"
+      ]
+    }
+  ]
+}
